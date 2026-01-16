@@ -325,20 +325,78 @@ st.markdown("""
 """, unsafe_allow_html=True)
 
 def load_brand_profiles():
-    """加载所有品牌档案"""
-    profiles_dir = Path("data/brand_profiles")
-    profiles = {}
+      """加载所有品牌档案"""
+      import os
 
-    if profiles_dir.exists():
-        for json_file in profiles_dir.glob("*.json"):
-            try:
-                with open(json_file, 'r', encoding='utf-8') as f:
-                    data = json.load(f)
-                    profiles[data['brand_id']] = data
-            except Exception as e:
-                st.error(f"加载品牌档案失败: {e}")
+      # 获取当前文件所在目录
+      current_dir = Path(__file__).parent
+      profiles_dir = current_dir / "data" / "brand_profiles"
 
-    return profiles
+      # 显示调试信息
+      st.info(f"🔍 DEBUG 信息：")
+      st.write(f"• 当前文件: {__file__}")
+      st.write(f"• 当前目录: {current_dir}")
+      st.write(f"• 查找路径: {profiles_dir}")
+      st.write(f"• 路径存在? {profiles_dir.exists()}")
+
+      # 如果路径不存在，尝试列出当前目录内容
+      if not profiles_dir.exists():
+          st.write(f"• 当前目录内容:")
+          try:
+              for item in current_dir.iterdir():
+                  st.write(f"  - {item.name}")
+          except Exception as e:
+              st.write(f"  无法列出: {e}")
+
+      profiles = {}
+
+      if profiles_dir.exists():
+          json_files = list(profiles_dir.glob("*.json"))
+          st.success(f"✅ 找到 {len(json_files)} 个品牌配置文件")
+
+          for json_file in json_files:
+              try:
+                  with open(json_file, 'r', encoding='utf-8') as f:
+                      data = json.load(f)
+                      profiles[data['brand_id']] = data
+                      st.write(f"  ✓ 加载: {data.get('brand_name', data['brand_id'])}")
+              except Exception as e:
+                  st.error(f"❌ 加载失败 {json_file.name}: {e}")
+      else:
+          st.error(f"❌ 品牌配置目录不存在: {profiles_dir}")
+
+          # 尝试其他可能的路径
+          st.write("🔍 尝试其他路径...")
+
+          # 尝试从当前工作目录查找
+          cwd = Path(os.getcwd())
+          st.write(f"• 当前工作目录: {cwd}")
+
+          alt_paths = [
+              cwd / "data" / "brand_profiles",
+              cwd / "brand-color-detection-deploy" / "data" / "brand_profiles",
+              Path("/app/ai-club/brand-color-detection-deploy/data/brand_profiles"),
+          ]
+
+          for alt_path in alt_paths:
+              st.write(f"• 尝试: {alt_path}")
+              st.write(f"  存在? {alt_path.exists()}")
+              if alt_path.exists():
+                  st.success(f"✅ 找到了！使用此路径")
+                  profiles_dir = alt_path
+                  json_files = list(profiles_dir.glob("*.json"))
+                  st.write(f"  包含 {len(json_files)} 个 JSON 文件")
+
+                  for json_file in json_files:
+                      try:
+                          with open(json_file, 'r', encoding='utf-8') as f:
+                              data = json.load(f)
+                              profiles[data['brand_id']] = data
+                      except Exception as e:
+                          st.error(f"加载失败: {e}")
+                  break
+
+      return profiles
 
 def detect_colors_simple(image, brand_data):
     """简化版颜色检测"""
