@@ -1,0 +1,55 @@
+# 品牌色彩检测智能体配置文件
+
+# 模型配置
+models:
+  clip_model: "openai/clip-vit-base-patch32"  # CLIP 语义理解模型
+  sentence_model: "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2"  # 文案分析模型
+  device: "cuda"  # cuda / cpu
+  batch_size: 8  # GPU 批量处理大小
+
+# OCR 配置
+ocr:
+  engine: "easyocr"  # easyocr / paddleocr
+  languages: ["ch_sim", "en"]  # 支持的语言
+  gpu: true
+
+# 颜色检测配置
+color_detection:
+  num_clusters: 5  # K-means 聚类数量
+  delta_e_threshold: 10.0  # ΔE 警告阈值
+  min_color_ratio: 0.05  # 忽略占比小于 5% 的颜色
+
+# 评分权重（动态调整）
+scoring_weights:
+  # 有文字物料的权重
+  with_text:
+    color: 0.30
+    semantic: 0.25
+    style: 0.20
+    font: 0.15
+    text_style: 0.10
+
+  # 无文字物料的权重
+  without_text:
+    color: 0.40
+    semantic: 0.35
+    style: 0.25
+
+# 报告配置
+report:
+  format: "html"  # html
+  language: "zh-CN"
+  theme: "modern"  # modern / classic
+  output_dir: "outputs"
+
+# Web 应用配置
+web:
+  title: "品牌色彩检测智能体"
+  port: 8501
+  max_upload_size: 50  # MB
+
+# 数据存储配置
+storage:
+  brand_profiles_dir: "data/brand_profiles"
+  test_materials_dir: "data/test_materials"
+  cache_dir: "models"

@@ -1,0 +1,206 @@
+{
+  "brand_id": "eufy",
+  "brand_name": "eufy",
+  "brand_type": "sub_brand",
+  "parent_brand": "Anker Innovations",
+  "colors": [
+    {
+      "rgb": [
+        255,
+        255,
+        255
+      ],
+      "hex": "#FFFFFF",
+      "lab": [
+        100.0,
+        0.0,
+        0.0
+      ],
+      "ratio": 0.35,
+      "name": "White",
+      "category": "中性色"
+    },
+    {
+      "rgb": [
+        8,
+        10,
+        15
+      ],
+      "hex": "#080A0F",
+      "lab": [
+        3.5,
+        0.5,
+        -2.0
+      ],
+      "ratio": 0.3,
+      "name": "Black",
+      "category": "中性色"
+    },
+    {
+      "rgb": [
+        242,
+        245,
+        250
+      ],
+      "hex": "#F2F5FA",
+      "lab": [
+        96.5,
+        -1.5,
+        -3.5
+      ],
+      "ratio": 0.05,
+      "name": "Gray 1",
+      "category": "中性色"
+    },
+    {
+      "rgb": [
+        215,
+        224,
+        236
+      ],
+      "hex": "#D7E0EC",
+      "lab": [
+        88.0,
+        -2.5,
+        -6.0
+      ],
+      "ratio": 0.04,
+      "name": "Gray 2",
+      "category": "中性色"
+    },
+    {
+      "rgb": [
+        186,
+        200,
+        220
+      ],
+      "hex": "#BAC8DC",
+      "lab": [
+        79.5,
+        -3.5,
+        -9.5
+      ],
+      "ratio": 0.03,
+      "name": "Gray 3",
+      "category": "中性色"
+    },
+    {
+      "rgb": [
+        141,
+        155,
+        177
+      ],
+      "hex": "#8D9BB1",
+      "lab": [
+        63.0,
+        -3.0,
+        -11.0
+      ],
+      "ratio": 0.03,
+      "name": "Gray 4",
+      "category": "中性色"
+    },
+    {
+      "rgb": [
+        0,
+        100,
+        180
+      ],
+      "hex": "#0064B4",
+      "lab": [
+        40.0,
+        10.0,
+        -45.0
+      ],
+      "ratio": 0.18,
+      "name": "eufy 品牌深蓝",
+      "category": "品牌色"
+    },
+    {
+      "rgb": [
+        118,
+        135,
+        243
+      ],
+      "hex": "#7687F3",
+      "lab": [
+        60.0,
+        18.0,
+        -50.0
+      ],
+      "ratio": 0.02,
+      "name": "渐变蓝紫",
+      "category": "多彩色"
+    }
+  ],
+  "color_rules": {
+    "中性色": {
+      "target_ratio": 0.8,
+      "tolerance": 0.1,
+      "description": "中性色应占80%（±10%）"
+    },
+    "品牌色": {
+      "target_ratio": 0.18,
+      "tolerance": 0.05,
+      "description": "品牌深蓝应占18%（±5%）"
+    },
+    "多彩色": {
+      "target_ratio": 0.02,
+      "tolerance": 0.03,
+      "description": "多彩色可占0-5%"
+    }
+  },
+  "visual_keywords": [
+    "智能家居",
+    "可靠",
+    "科技",
+    "安全",
+    "深沉"
+  ],
+  "fonts": {
+    "primary": "Mont for Anker",
+    "secondary": "Mont",
+    "chinese": "鸿蒙字体 / HarmonyOS Sans",
+    "style": "无衬线体",
+    "features": {
+      "weight": "Regular, Medium, Bold",
+      "usage": "主标题使用 Bold，正文使用 Regular/Medium"
+    }
+  },
+  "text_style": {
+    "tone": "可靠、专业、温馨",
+    "keywords": [
+      "智能",
+      "安全",
+      "家居",
+      "可靠"
+    ],
+    "avoid_words": [
+      "复杂",
+      "危险"
+    ]
+  },
+  "style_features": {
+    "visual_style": "以深蓝色为主，传达可靠与科技感，适合智能家居产品",
+    "style_keywords": [
+      "深蓝",
+      "可靠",
+      "科技感",
+      "智能家居",
+      "安全"
+    ]
+  },
+  "description": "eufy 是 Anker Innovations 旗下的智能家居品牌。使用深蓝色作为品牌色，传达可靠与科技感。色彩系统以中性色为主（80%），搭配品牌深蓝（18%），营造专业可靠的智能家居氛围。",
+  "industry": "消费电子 / 智能家居",
+  "created_at": "2026-01-15T00:00:00",
+  "updated_at": "2026-01-15T00:00:00",
+  "version": "1.0",
+  "layout_rules": {
+    "alignment": "center",
+    "spacing": "normal",
+    "hierarchy": true,
+    "balance": "symmetric",
+    "whitespace": "moderate",
+    "description": "eufy 智能家居：温馨可靠，注重对称平衡"
+  }
+}
