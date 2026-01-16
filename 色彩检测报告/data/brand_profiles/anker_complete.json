@@ -1,0 +1,290 @@
+{
+  "brand_id": "anker_complete",
+  "brand_name": "Anker Innovations (完整版)",
+  "brand_type": "parent",
+  "sub_brands": ["anker", "eufy", "soundcore"],
+  "colors": [
+    {
+      "rgb": [255, 255, 255],
+      "hex": "#FFFFFF",
+      "lab": [100.0, 0.0, 0.0],
+      "ratio": 0.35,
+      "name": "White",
+      "category": "中性色"
+    },
+    {
+      "rgb": [8, 10, 15],
+      "hex": "#080A0F",
+      "lab": [3.5, 0.5, -2.0],
+      "ratio": 0.25,
+      "name": "Black",
+      "category": "中性色"
+    },
+    {
+      "rgb": [242, 245, 250],
+      "hex": "#F2F5FA",
+      "lab": [96.5, -1.5, -3.5],
+      "ratio": 0.05,
+      "name": "Gray 1",
+      "category": "中性色"
+    },
+    {
+      "rgb": [215, 224, 236],
+      "hex": "#D7E0EC",
+      "lab": [88.0, -2.5, -6.0],
+      "ratio": 0.04,
+      "name": "Gray 2",
+      "category": "中性色"
+    },
+    {
+      "rgb": [186, 200, 220],
+      "hex": "#BAC8DC",
+      "lab": [79.5, -3.5, -9.5],
+      "ratio": 0.04,
+      "name": "Gray 3",
+      "category": "中性色"
+    },
+    {
+      "rgb": [141, 155, 177],
+      "hex": "#8D9BB1",
+      "lab": [63.0, -3.0, -11.0],
+      "ratio": 0.03,
+      "name": "Gray 4",
+      "category": "中性色"
+    },
+    {
+      "rgb": [94, 104, 121],
+      "hex": "#5E6879",
+      "lab": [43.5, -2.0, -10.0],
+      "ratio": 0.02,
+      "name": "Gray 5",
+      "category": "中性色"
+    },
+    {
+      "rgb": [51, 56, 71],
+      "hex": "#333847",
+      "lab": [24.0, -1.0, -8.5],
+      "ratio": 0.02,
+      "name": "Gray 6",
+      "category": "中性色"
+    },
+    {
+      "rgb": [77, 168, 245],
+      "hex": "#4DA8F5",
+      "lab": [65.0, -5.0, -40.0],
+      "ratio": 0.15,
+      "name": "品牌蓝",
+      "category": "品牌色"
+    },
+    {
+      "rgb": [255, 165, 100],
+      "hex": "#FFA564",
+      "lab": [75.0, 30.0, 50.0],
+      "ratio": 0.03,
+      "name": "辅助橙",
+      "category": "辅助色"
+    },
+    {
+      "rgb": [118, 135, 243],
+      "hex": "#7687F3",
+      "lab": [60.0, 18.0, -50.0],
+      "ratio": 0.02,
+      "name": "渐变蓝紫",
+      "category": "多彩色"
+    },
+    {
+      "rgb": [210, 216, 255],
+      "hex": "#D2D8FF",
+      "lab": [87.0, 8.0, -23.0],
+      "ratio": 0.01,
+      "name": "网格渐变 - Bright 1",
+      "category": "渐变色",
+      "gradient_type": "Bright"
+    },
+    {
+      "rgb": [202, 228, 255],
+      "hex": "#CAE4FF",
+      "lab": [90.0, -5.0, -15.0],
+      "ratio": 0.01,
+      "name": "网格渐变 - Bright 2",
+      "category": "渐变色",
+      "gradient_type": "Bright"
+    },
+    {
+      "rgb": [228, 250, 240],
+      "hex": "#E4FAF0",
+      "lab": [97.0, -8.0, 5.0],
+      "ratio": 0.01,
+      "name": "网格渐变 - Bright 3",
+      "category": "渐变色",
+      "gradient_type": "Bright"
+    },
+    {
+      "rgb": [105, 103, 238],
+      "hex": "#6967EE",
+      "lab": [52.0, 35.0, -60.0],
+      "ratio": 0.01,
+      "name": "网格渐变 - Vibrant 1",
+      "category": "渐变色",
+      "gradient_type": "Vibrant"
+    },
+    {
+      "rgb": [140, 177, 234],
+      "hex": "#8CB1EA",
+      "lab": [72.0, -5.0, -28.0],
+      "ratio": 0.01,
+      "name": "网格渐变 - Vibrant 2",
+      "category": "渐变色",
+      "gradient_type": "Vibrant"
+    },
+    {
+      "rgb": [170, 224, 215],
+      "hex": "#AAE0D7",
+      "lab": [86.0, -20.0, 0.0],
+      "ratio": 0.01,
+      "name": "网格渐变 - Vibrant 3",
+      "category": "渐变色",
+      "gradient_type": "Vibrant"
+    },
+    {
+      "rgb": [251, 230, 207],
+      "hex": "#FBE6CF",
+      "lab": [92.0, 5.0, 18.0],
+      "ratio": 0.01,
+      "name": "网格渐变 - Vibrant 4",
+      "category": "渐变色",
+      "gradient_type": "Vibrant"
+    },
+    {
+      "rgb": [45, 36, 203],
+      "hex": "#2D24CB",
+      "lab": [28.0, 45.0, -70.0],
+      "ratio": 0.01,
+      "name": "网格渐变 - Deep 1",
+      "category": "渐变色",
+      "gradient_type": "Deep"
+    },
+    {
+      "rgb": [0, 58, 163],
+      "hex": "#003AA3",
+      "lab": [25.0, 20.0, -50.0],
+      "ratio": 0.01,
+      "name": "网格渐变 - Deep 2",
+      "category": "渐变色",
+      "gradient_type": "Deep"
+    },
+    {
+      "rgb": [92, 187, 197],
+      "hex": "#5CBBC5",
+      "lab": [72.0, -25.0, -12.0],
+      "ratio": 0.01,
+      "name": "网格渐变 - Deep 3",
+      "category": "渐变色",
+      "gradient_type": "Deep"
+    },
+    {
+      "rgb": [166, 159, 143],
+      "hex": "#A69F8F",
+      "lab": [66.0, 0.0, 10.0],
+      "ratio": 0.01,
+      "name": "网格渐变 - Deep 4",
+      "category": "渐变色",
+      "gradient_type": "Deep"
+    }
+  ],
+  "color_rules": {
+    "中性色": {
+      "min_ratio": 0.70,
+      "max_ratio": 0.90,
+      "description": "中性色应占70%-90%，作为主色调"
+    },
+    "品牌色": {
+      "min_ratio": 0.10,
+      "max_ratio": 0.25,
+      "description": "品牌色应占10%-25%，传达品牌身份"
+    },
+    "辅助色": {
+      "min_ratio": 0.00,
+      "max_ratio": 0.05,
+      "description": "辅助色应占0%-5%，点缀使用"
+    },
+    "多彩色": {
+      "min_ratio": 0.00,
+      "max_ratio": 0.20,
+      "description": "多彩色可选，最多占20%"
+    },
+    "渐变色": {
+      "min_ratio": 0.00,
+      "max_ratio": 0.30,
+      "description": "网格渐变色可选，用于主画面和文化周边，最多占30%。包含Bright(明快)、Vibrant(鲜活)、Deep(深邃)三种类型"
+    }
+  },
+  "visual_keywords": [
+    "科技",
+    "创新",
+    "简洁",
+    "专业",
+    "光能转化",
+    "明快透达"
+  ],
+  "fonts": {
+    "primary": "Mont for Anker",
+    "secondary": "Mont",
+    "chinese": "鸿蒙字体 / HarmonyOS Sans",
+    "style": "无衬线体",
+    "features": {
+      "weight": "Regular, Medium, Bold",
+      "usage": "主标题使用 Bold，正文使用 Regular/Medium"
+    }
+  },
+  "layout_rules": {
+    "alignment": "left",
+    "spacing": "normal",
+    "hierarchy": true,
+    "balance": "asymmetric",
+    "whitespace": "generous",
+    "description": "简洁大气，左对齐为主，注重留白和层级关系"
+  },
+  "text_style": {
+    "tone": "专业、创新、简洁",
+    "keywords": [
+      "创新",
+      "科技",
+      "智能",
+      "可靠",
+      "能量",
+      "终极"
+    ],
+    "avoid_words": [
+      "廉价",
+      "复杂",
+      "笨重"
+    ],
+    "example_texts": [
+      "Seek Ultimate - 追求终极",
+      "Ultimate Innovation - 终极创新",
+      "Igniting Possibilities - 点燃可能性"
+    ]
+  },
+  "style_features": {
+    "visual_style": "光能转化、现代科技、简约渐变",
+    "clip_embedding": null,
+    "style_keywords": [
+      "科技感",
+      "光能转化",
+      "简洁",
+      "创新",
+      "明快",
+      "透达",
+      "渐变",
+      "蓝色调",
+      "灰色系",
+      "专业"
+    ]
+  },
+  "description": "Anker Innovations 家族品牌色彩系统。中性色作为主色（70-90%），为品牌大部分视觉注入科技感。品牌色（10-25%）传达品牌身份，辅助色（0-5%）用于点缀。网格渐变色系统（0-30%）分为Bright（明快）、Vibrant（鲜活）、Deep（深邃）三种类型，用于主画面和文化周边。以'光能转化'为视觉主题，打造明快透达的视觉印象。",
+  "industry": "消费电子 / 科技",
+  "created_at": "2026-01-15T00:00:00",
+  "updated_at": "2026-01-15T00:00:00",
+  "version": "2.0"
+}

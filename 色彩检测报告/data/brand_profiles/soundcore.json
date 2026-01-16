@@ -1,0 +1,206 @@
+{
+  "brand_id": "soundcore",
+  "brand_name": "soundcore",
+  "brand_type": "sub_brand",
+  "parent_brand": "Anker Innovations",
+  "colors": [
+    {
+      "rgb": [
+        255,
+        255,
+        255
+      ],
+      "hex": "#FFFFFF",
+      "lab": [
+        100.0,
+        0.0,
+        0.0
+      ],
+      "ratio": 0.3,
+      "name": "White",
+      "category": "中性色"
+    },
+    {
+      "rgb": [
+        8,
+        10,
+        15
+      ],
+      "hex": "#080A0F",
+      "lab": [
+        3.5,
+        0.5,
+        -2.0
+      ],
+      "ratio": 0.35,
+      "name": "Black",
+      "category": "中性色"
+    },
+    {
+      "rgb": [
+        242,
+        245,
+        250
+      ],
+      "hex": "#F2F5FA",
+      "lab": [
+        96.5,
+        -1.5,
+        -3.5
+      ],
+      "ratio": 0.05,
+      "name": "Gray 1",
+      "category": "中性色"
+    },
+    {
+      "rgb": [
+        215,
+        224,
+        236
+      ],
+      "hex": "#D7E0EC",
+      "lab": [
+        88.0,
+        -2.5,
+        -6.0
+      ],
+      "ratio": 0.04,
+      "name": "Gray 2",
+      "category": "中性色"
+    },
+    {
+      "rgb": [
+        186,
+        200,
+        220
+      ],
+      "hex": "#BAC8DC",
+      "lab": [
+        79.5,
+        -3.5,
+        -9.5
+      ],
+      "ratio": 0.03,
+      "name": "Gray 3",
+      "category": "中性色"
+    },
+    {
+      "rgb": [
+        141,
+        155,
+        177
+      ],
+      "hex": "#8D9BB1",
+      "lab": [
+        63.0,
+        -3.0,
+        -11.0
+      ],
+      "ratio": 0.03,
+      "name": "Gray 4",
+      "category": "中性色"
+    },
+    {
+      "rgb": [
+        72,
+        200,
+        240
+      ],
+      "hex": "#48C8F0",
+      "lab": [
+        75.0,
+        -20.0,
+        -30.0
+      ],
+      "ratio": 0.18,
+      "name": "soundcore 品牌青蓝",
+      "category": "品牌色"
+    },
+    {
+      "rgb": [
+        163,
+        223,
+        206
+      ],
+      "hex": "#A3DFCE",
+      "lab": [
+        84.0,
+        -20.0,
+        5.0
+      ],
+      "ratio": 0.02,
+      "name": "渐变青绿",
+      "category": "多彩色"
+    }
+  ],
+  "color_rules": {
+    "中性色": {
+      "target_ratio": 0.8,
+      "tolerance": 0.1,
+      "description": "中性色应占80%（±10%）"
+    },
+    "品牌色": {
+      "target_ratio": 0.18,
+      "tolerance": 0.05,
+      "description": "品牌青蓝应占18%（±5%）"
+    },
+    "多彩色": {
+      "target_ratio": 0.02,
+      "tolerance": 0.03,
+      "description": "多彩色可占0-5%"
+    }
+  },
+  "visual_keywords": [
+    "音频",
+    "活力",
+    "年轻",
+    "动感",
+    "清新"
+  ],
+  "fonts": {
+    "primary": "Mont for Anker",
+    "secondary": "Mont",
+    "chinese": "鸿蒙字体 / HarmonyOS Sans",
+    "style": "无衬线体",
+    "features": {
+      "weight": "Regular, Medium, Bold",
+      "usage": "主标题使用 Bold，正文使用 Regular/Medium"
+    }
+  },
+  "text_style": {
+    "tone": "活力、年轻、动感",
+    "keywords": [
+      "音乐",
+      "活力",
+      "自由",
+      "动感"
+    ],
+    "avoid_words": [
+      "沉闷",
+      "老旧"
+    ]
+  },
+  "style_features": {
+    "visual_style": "以青蓝色为主，传达活力与动感，适合音频产品",
+    "style_keywords": [
+      "青蓝",
+      "活力",
+      "动感",
+      "年轻",
+      "音频"
+    ]
+  },
+  "description": "soundcore 是 Anker Innovations 旗下的音频品牌。使用青蓝色作为品牌色，传达活力与动感。色彩系统以中性色为主（80%），搭配品牌青蓝（18%），营造年轻活力的音频产品氛围。",
+  "industry": "消费电子 / 音频产品",
+  "created_at": "2026-01-15T00:00:00",
+  "updated_at": "2026-01-15T00:00:00",
+  "version": "1.0",
+  "layout_rules": {
+    "alignment": "center",
+    "spacing": "loose",
+    "hierarchy": true,
+    "balance": "symmetric",
+    "whitespace": "moderate",
+    "description": "soundcore 音频：动感活力，富有节奏感"
+  }
+}

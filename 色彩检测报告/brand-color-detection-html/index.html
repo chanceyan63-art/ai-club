@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>品牌色彩检测工具</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="container">
+        <!-- 头部 -->
+        <header class="header">
+            <div class="logo">🎨</div>
+            <h1 class="title">品牌色彩检测工具</h1>
+            <p class="subtitle">快速检测图片色彩是否符合品牌规范</p>
+        </header>
+
+        <!-- 主内容区 -->
+        <main class="main-content">
+            <!-- 品牌选择 -->
+            <section class="section card">
+                <h2 class="section-title">
+                    <span class="icon">🏷️</span>
+                    选择品牌
+                </h2>
+                <select id="brandSelect" class="brand-select">
+                    <option value="">请选择品牌...</option>
+                    <option value="anker">Anker</option>
+                    <option value="eufy">Eufy</option>
+                    <option value="soundcore">Soundcore</option>
+                </select>
+                <div id="brandInfo" class="brand-info hidden"></div>
+            </section>
+
+            <!-- 图片上传 -->
+            <section class="section card">
+                <h2 class="section-title">
+                    <span class="icon">📸</span>
+                    上传图片
+                </h2>
+                <div class="upload-area" id="uploadArea">
+                    <div class="upload-icon">☁️</div>
+                    <p class="upload-text">点击或拖拽图片到这里</p>
+                    <p class="upload-hint">支持 JPG、PNG 格式</p>
+                    <input type="file" id="fileInput" accept="image/*" class="file-input">
+                </div>
+                <div id="imagePreview" class="image-preview hidden"></div>
+            </section>
+
+            <!-- 检测结果 -->
+            <section id="resultSection" class="section card hidden">
+                <h2 class="section-title">
+                    <span class="icon">📊</span>
+                    检测结果
+                </h2>
+
+                <!-- 综合评分 -->
+                <div class="score-card">
+                    <div class="score-label">综合评分</div>
+                    <div id="totalScore" class="score-value">--</div>
+                    <div class="score-bar">
+                        <div id="scoreProgress" class="score-progress"></div>
+                    </div>
+                </div>
+
+                <!-- 颜色分析 -->
+                <div class="analysis-section">
+                    <h3 class="analysis-title">🎨 颜色分析</h3>
+                    <div id="colorsResult" class="colors-grid"></div>
+                    <div id="colorMatch" class="match-result"></div>
+                </div>
+
+                <!-- 详细说明 -->
+                <div class="details-section">
+                    <h3 class="analysis-title">📋 详细说明</h3>
+                    <div id="detailsText" class="details-text"></div>
+                </div>
+
+                <!-- 改进建议 -->
+                <div class="suggestions-section">
+                    <h3 class="analysis-title">💡 改进建议</h3>
+                    <ul id="suggestionsList" class="suggestions-list"></ul>
+                </div>
+            </section>
+        </main>
+
+        <!-- 页脚 -->
+        <footer class="footer">
+            <p>品牌色彩检测工具 v1.0 | 纯前端版本</p>
+            <p class="note">⚠️ 注意：此为简化版本，仅支持基础颜色检测功能</p>
+        </footer>
+    </div>
+
+    <!-- 加载动画 -->
+    <div id="loadingOverlay" class="loading-overlay hidden">
+        <div class="loading-spinner"></div>
+        <p class="loading-text">正在分析...</p>
+    </div>
+
+    <script src="js/color-utils.js"></script>
+    <script src="js/app.js"></script>
+</body>
+</html>
